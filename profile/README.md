@@ -10,20 +10,26 @@ Homegrown IT Consulting is een eenmanszaak uit de regio Almelo. Ik help bedrijve
 
 ### Waar we voor staan
 
-| | |
-|---|---|
-| 🧭 **Zelf aan het roer** | Jij houdt de regie over je data, tools, apparaten en AI. |
-| 🔓 **Open source** | Zelf hosten in plaats van afhankelijk zijn van dure abonnementen en Big Tech. |
-| 🔒 **Privacy** | Onze tools draaien in je browser, zonder account en zonder tracking. |
-| 🌱 **Leren door te doen** | We doen het samen, tot je het zelf kunt. |
+<table>
+<tr><td>🧭 <b>Zelf aan het roer</b><br>Jij houdt de regie over je data, tools, apparaten en AI.</td></tr>
+<tr><td>🔓 <b>Open source</b><br>Zelf hosten in plaats van afhankelijk zijn van dure abonnementen en Big Tech.</td></tr>
+<tr><td>🔒 <b>Privacy</b><br>Onze tools draaien in je browser, zonder account en zonder tracking.</td></tr>
+<tr><td>🌱 <b>Leren door te doen</b><br>We doen het samen, tot je het zelf kunt.</td></tr>
+</table>
 
 ### Wat we bieden
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>🛠️ Digitalisering</b><br>Software kiezen, inrichten en overdragen, zodat je het zelf beheert.</td>
-<td width="33%" valign="top"><b>🤝 Coaching</b><br>1-op-1 of met een klein team, over privacy, onafhankelijkheid en AI.</td>
-<td width="33%" valign="top"><b>🎓 Educatie</b><br>Opleidingen en workshops op maat over AI, cybersecurity en privacy.</td>
+<td><b>🛠️ Digitalisering</b><br>Software kiezen, inrichten en overdragen, zodat je het zelf beheert.</td>
+</tr>
+<tr>
+<td><b>🤝 Coaching</b><br>1-op-1 of met een klein team, over privacy, onafhankelijkheid en AI.</td>
+</tr>
+<tr>
+<td><b>🎓 Educatie</b><br>Opleidingen en workshops op maat over AI, cybersecurity en privacy.</td>
+</tr>
+<tr>
 </tr>
 </table>
 
@@ -53,20 +59,26 @@ Homegrown IT Consulting is a one-person business from the Almelo area in the Net
 
 ### What we stand for
 
-| | |
-|---|---|
-| 🧭 **You at the helm** | You stay in control of your data, tools, devices and AI. |
-| 🔓 **Open source** | Self-hosting instead of relying on expensive subscriptions and Big Tech. |
-| 🔒 **Privacy** | Our tools run in your browser, without an account or tracking. |
-| 🌱 **Learning by doing** | We do it together until you can do it yourself. |
+<table>
+<tr><td>🧭 <b>You at the helm</b><br>You stay in control of your data, tools, devices and AI.</td></tr>
+<tr><td>🔓 <b>Open source</b><br>Self-hosting instead of relying on expensive subscriptions and Big Tech.</td></tr>
+<tr><td>🔒 <b>Privacy</b><br>Our tools run in your browser, without an account or tracking.</td></tr>
+<tr><td>🌱 <b>Learning by doing</b><br>We do it together until you can do it yourself.</td></tr>
+</table>
 
 ### What we offer
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>🛠️ Digitalisation</b><br>Choosing, setting up and handing over software, so you manage it yourself.</td>
-<td width="33%" valign="top"><b>🤝 Coaching</b><br>One-to-one or with a small team, on privacy, independence and AI.</td>
-<td width="33%" valign="top"><b>🎓 Education</b><br>Tailored training and workshops on AI, cybersecurity and privacy.</td>
+<td><b>🛠️ Digitalisation</b><br>Choosing, setting up and handing over software, so you manage it yourself.</td>
+</tr>
+<tr>
+<td><b>🤝 Coaching</b><br>One-to-one or with a small team, on privacy, independence and AI.</td>
+</tr>
+<tr>
+<td><b>🎓 Education</b><br>Tailored training and workshops on AI, cybersecurity and privacy.</td>
+</tr>
+<tr>
 </tr>
 </table>
 
