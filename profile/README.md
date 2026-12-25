@@ -29,8 +29,6 @@ Homegrown IT Consulting is een eenmanszaak uit de regio Almelo. Ik help bedrijve
 <tr>
 <td><b>🎓 Educatie</b><br>Opleidingen en workshops op maat over AI, cybersecurity en privacy.</td>
 </tr>
-<tr>
-</tr>
 </table>
 
 Op locatie in de regio Almelo, op afstand in heel Nederland.
@@ -77,8 +75,6 @@ Homegrown IT Consulting is a one-person business from the Almelo area in the Net
 </tr>
 <tr>
 <td><b>🎓 Education</b><br>Tailored training and workshops on AI, cybersecurity and privacy.</td>
-</tr>
-<tr>
 </tr>
 </table>
 
