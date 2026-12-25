@@ -1,34 +1,89 @@
-# Homegrown IT Consulting
+<p align="center">
+  <a href="https://homegrown-it.nl/"><img src="https://raw.githubusercontent.com/Homegrown-IT-Consulting/.github/e5d514aa80dd7f2704b867353cbbec682616fe97/profile/assets/banner.svg" alt="Homegrown IT Consulting: lokaal geworteld, zelf in beheer, digitaal vrij" width="100%"></a>
+</p>
 
-**Locally rooted · Self-managed · Digitally free**
+<details open>
+<summary><b>🇳🇱 Nederlands</b></summary>
+<br>
 
-Homegrown IT Consulting is a one-person IT consultancy from the Almelo area in the Netherlands. I help businesses, freelancers and families become digitally independent: practical, personal and without jargon.
+Homegrown IT Consulting is een eenmanszaak uit de regio Almelo. Ik help bedrijven, zzp'ers en gezinnen persoonlijk naar digitale onafhankelijkheid: praktisch en zonder jargon.
 
-## What we stand for
+### Waar we voor staan
 
-- **You stay in control:** of your data, your tools, your devices and your use of AI.
-- **Open source and self-hosting:** instead of depending on expensive subscriptions and Big Tech.
-- **Privacy:** our tools run in your browser, without an account or tracking.
-- **Learning by doing:** we work on it together until you can do it yourself.
+| | |
+|---|---|
+| 🧭 **Zelf aan het roer** | Jij houdt de regie over je data, tools, apparaten en AI. |
+| 🔓 **Open source** | Zelf hosten in plaats van afhankelijk zijn van dure abonnementen en Big Tech. |
+| 🔒 **Privacy** | Onze tools draaien in je browser, zonder account en zonder tracking. |
+| 🌱 **Leren door te doen** | We doen het samen, tot je het zelf kunt. |
 
-## What we offer
+### Wat we bieden
 
-**Services** (on site around Almelo, remotely throughout the Netherlands)
+<table>
+<tr>
+<td width="33%" valign="top"><b>🛠️ Digitalisering</b><br>Software kiezen, inrichten en overdragen, zodat je het zelf beheert.</td>
+<td width="33%" valign="top"><b>🤝 Coaching</b><br>1-op-1 of met een klein team, over privacy, onafhankelijkheid en AI.</td>
+<td width="33%" valign="top"><b>🎓 Educatie</b><br>Opleidingen en workshops op maat over AI, cybersecurity en privacy.</td>
+</tr>
+</table>
 
-- **Digitalisation:** choosing, setting up and handing over software you manage yourself.
-- **Coaching:** one-to-one or small teams, on privacy, independence and AI.
-- **Education:** tailored training and workshops on AI, cybersecurity and privacy.
+Op locatie in de regio Almelo, op afstand in heel Nederland.
 
-**Tools** for freelancers and small businesses, in the [shop](https://shop.homegrown-it.cloud/): one file, works offline, one-time purchase, interface in Dutch, English and German.
+### Tools
 
-**Free tools**
+**[🛒 Naar de shop](https://shop.homegrown-it.cloud/)**: kleine tools voor zzp'ers en kleine bedrijven. Eén bestand, werkt offline, eenmalige aankoop, in het Nederlands, Engels en Duits.
 
-- [Blur Faces](https://blur-faces.homegrown-it.cloud/): blur faces in photos, nothing is uploaded ([source](https://github.com/Homegrown-IT-Consulting/gezichten-vervagen))
-- [Avatar Maker](https://avatar-maker.homegrown-it.cloud/): make an avatar from initials or an emoji ([source](https://github.com/Homegrown-IT-Consulting/avatar-maker))
-- [FOSS Navigator](https://foss-navigator.homegrown-it.cloud/): find open source alternatives to the software you use
+| Gratis tool | Wat het doet |
+|---|---|
+| [Blur Faces](https://blur-faces.homegrown-it.cloud/) | Gezichten in foto's vervagen, zonder upload · [broncode](https://github.com/Homegrown-IT-Consulting/gezichten-vervagen) |
+| [Avatar Maker](https://avatar-maker.homegrown-it.cloud/) | Een avatar maken van initialen of een emoji · [broncode](https://github.com/Homegrown-IT-Consulting/avatar-maker) |
+| [FOSS Navigator](https://foss-navigator.homegrown-it.cloud/) | Open-source alternatieven vinden voor je software |
 
-## Get in touch
+### Contact
 
-[homegrown-it.nl](https://homegrown-it.nl/) · [Book a free introduction](https://homegrown-it.nl/#contact) · [LinkedIn](https://www.linkedin.com/in/homegrown-it)
+**[☕ Plan een gratis kennismaking](https://homegrown-it.nl/#contact)** · [homegrown-it.nl](https://homegrown-it.nl/) · [LinkedIn](https://www.linkedin.com/in/homegrown-it)
 
-*Wij helpen je ook gewoon in het Nederlands.*
+</details>
+
+<details>
+<summary><b>🇬🇧 English (click to read)</b></summary>
+<br>
+
+Homegrown IT Consulting is a one-person business from the Almelo area in the Netherlands. I personally help businesses, freelancers and families become digitally independent: practical and without jargon.
+
+### What we stand for
+
+| | |
+|---|---|
+| 🧭 **You at the helm** | You stay in control of your data, tools, devices and AI. |
+| 🔓 **Open source** | Self-hosting instead of relying on expensive subscriptions and Big Tech. |
+| 🔒 **Privacy** | Our tools run in your browser, without an account or tracking. |
+| 🌱 **Learning by doing** | We do it together until you can do it yourself. |
+
+### What we offer
+
+<table>
+<tr>
+<td width="33%" valign="top"><b>🛠️ Digitalisation</b><br>Choosing, setting up and handing over software, so you manage it yourself.</td>
+<td width="33%" valign="top"><b>🤝 Coaching</b><br>One-to-one or with a small team, on privacy, independence and AI.</td>
+<td width="33%" valign="top"><b>🎓 Education</b><br>Tailored training and workshops on AI, cybersecurity and privacy.</td>
+</tr>
+</table>
+
+On site around Almelo, remotely throughout the Netherlands.
+
+### Tools
+
+**[🛒 Visit the shop](https://shop.homegrown-it.cloud/)**: small tools for freelancers and small businesses. One file, works offline, one-time purchase, in Dutch, English and German.
+
+| Free tool | What it does |
+|---|---|
+| [Blur Faces](https://blur-faces.homegrown-it.cloud/) | Blur faces in photos, without uploading them · [source](https://github.com/Homegrown-IT-Consulting/gezichten-vervagen) |
+| [Avatar Maker](https://avatar-maker.homegrown-it.cloud/) | Make an avatar from initials or an emoji · [source](https://github.com/Homegrown-IT-Consulting/avatar-maker) |
+| [FOSS Navigator](https://foss-navigator.homegrown-it.cloud/) | Find open source alternatives to your software |
+
+### Get in touch
+
+**[☕ Book a free introduction](https://homegrown-it.nl/#contact)** · [homegrown-it.nl](https://homegrown-it.nl/) · [LinkedIn](https://www.linkedin.com/in/homegrown-it)
+
+</details>
